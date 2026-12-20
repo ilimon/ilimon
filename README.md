@@ -6,9 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/ilimon/ilimon.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilimon-github-io-dark.svg"><img src="assets/project-ilimon-github-io-light.svg" width="49%" alt="ilimon.github.io"></picture></a>&nbsp;<a href="https://github.com/ilimon/via-Userscripts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-via-userscripts-dark.svg"><img src="assets/project-via-userscripts-light.svg" width="49%" alt="via-Userscripts"></picture></a>
-
-<a href="https://github.com/ilimon/ha_max"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ha-max-dark.svg"><img src="assets/project-ha-max-light.svg" width="49%" alt="ha_max"></picture></a>&nbsp;<a href="https://github.com/ilimon/via-browser-optimization-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-via-browser-optimization-guide-dark.svg"><img src="assets/project-via-browser-optimization-guide-light.svg" width="49%" alt="via-browser-optimization-guide"></picture></a>
+<a href="https://github.com/ilimon/Blogger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-blogger-dark.svg"><img src="assets/project-blogger-light.svg" width="49%" alt="Blogger"></picture></a>&nbsp;<a href="https://github.com/ilimon/ilimon.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilimon-github-io-dark.svg"><img src="assets/project-ilimon-github-io-light.svg" width="49%" alt="ilimon.github.io"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
