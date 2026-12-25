@@ -1,5 +1,5 @@
 {
- "key": "2d15cf96",
+ "key": "3d452ee2",
  "stars": 2,
  "contributions": 30,
  "repos": 64,
@@ -149,15 +149,6 @@
  },
  "pins": [
   {
-   "name": "Blogger",
-   "url": "https://github.com/ilimon/Blogger",
-   "text": "Important Files Of Blogger",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
    "name": "ilimon.github.io",
    "url": "https://github.com/ilimon/ilimon.github.io",
    "text": "My Upgraded Portfolio 2021.",
@@ -167,6 +158,26 @@
    "topics": [
     "personal-portfolio",
     "personal-website"
+   ]
+  },
+  {
+   "name": "NBoard",
+   "url": "https://github.com/ilimon/NBoard",
+   "text": "Bangla-first keyboard. Open source. Zero telemetry.  A lightweight, privacy-respecting Android IME built with Jetpack Compose and a Rust core—refined from Kiebord & KieBoard+. Signed, verifiable, and calm by design.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "bangla-keyboard",
+    "keyboard",
+    "privacy",
+    "android",
+    "android-app",
+    "bangla",
+    "bengali",
+    "borno",
+    "foss",
+    "ime"
    ]
   }
  ],
@@ -195,14 +206,21 @@
   {
    "name": "NBoard",
    "url": "https://github.com/ilimon/NBoard",
-   "text": "Kiebord (Borno CE) - A FREE, open-source input method editor (IME) for Android",
+   "text": "Bangla-first keyboard. Open source. Zero telemetry.  A lightweight, privacy-respecting Android IME built with Jetpack Compose and a Rust core—refined from Kiebord & KieBoard+. Signed, verifiable, and calm by design.",
    "fork": true,
    "stars": 0,
    "language": "Kotlin",
    "topics": [
     "bangla-keyboard",
     "keyboard",
-    "privacy"
+    "privacy",
+    "android",
+    "android-app",
+    "bangla",
+    "bengali",
+    "borno",
+    "foss",
+    "ime"
    ]
   },
   {

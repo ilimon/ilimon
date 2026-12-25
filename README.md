@@ -6,7 +6,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/ilimon/Blogger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-blogger-dark.svg"><img src="assets/project-blogger-light.svg" width="49%" alt="Blogger"></picture></a>&nbsp;<a href="https://github.com/ilimon/ilimon.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilimon-github-io-dark.svg"><img src="assets/project-ilimon-github-io-light.svg" width="49%" alt="ilimon.github.io"></picture></a>
+<a href="https://github.com/ilimon/ilimon.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ilimon-github-io-dark.svg"><img src="assets/project-ilimon-github-io-light.svg" width="49%" alt="ilimon.github.io"></picture></a>&nbsp;<a href="https://github.com/ilimon/NBoard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nboard-dark.svg"><img src="assets/project-nboard-light.svg" width="49%" alt="NBoard"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
